@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-27T21:53:06",
-  "today": "2026-11-27",
+  "generated_at": "2026-11-28T20:49:55",
+  "today": "2026-11-28",
   "point_hours": 32,
   "full_monthly_points": 4,
   "months": [
@@ -23,7 +23,7 @@
    "2027-06",
    "2027-07"
   ],
-  "asana_snapshot_date": "2026-11-27",
+  "asana_snapshot_date": "2026-11-28",
   "sources": {
    "capacity_sheet": "https://docs.google.com/spreadsheets/d/1YD9b8vLnglbA5pmFO6HsE-bvMq7wluHv1P1wY4FCujw/edit?gid=1025292964",
    "asana_project_base": "https://app.asana.com/0/",
@@ -1807,7 +1807,7 @@
     "type": "on_track",
     "level": 1,
     "reasons": [
-     "No status update in 109 days (weekly cadence expected)"
+     "No status update in 110 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\n    Course wrap up; Juliette doing a great job at SOP!\n    Project Close\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------",
     "author": "Annie Conaghan"
@@ -3078,7 +3078,7 @@
     "type": "complete",
     "level": 1,
     "reasons": [
-     "No status update in 32 days (weekly cadence expected)"
+     "No status update in 33 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\n\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------",
     "author": "Michael Lerma"
@@ -3786,7 +3786,7 @@
     "type": "on_track",
     "level": 1,
     "reasons": [
-     "No status update in 88 days (weekly cadence expected)"
+     "No status update in 89 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\nNo new updates\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------",
     "author": "Annie Conaghan"
@@ -6497,7 +6497,7 @@
     "type": "on_track",
     "level": 1,
     "reasons": [
-     "No status update in 53 days (weekly cadence expected)"
+     "No status update in 54 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\nFinal adjustments to the Academic Letters for participants and we developed a system for these letters. \n\n----------------------------------------\n\nNext Steps\n\n\n\n----------------------------------------",
     "author": "Annie Conaghan"
@@ -6908,7 +6908,7 @@
     "type": "on_track",
     "level": 1,
     "reasons": [
-     "No status update in 200 days (weekly cadence expected)"
+     "No status update in 201 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\n    Discussing FC1 with Brad this week. \n    Creating best practices doc for studio sessions\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------",
     "author": "Derrick Patrick"
@@ -7192,7 +7192,16 @@
    "over_budget": false,
    "over_plan": false,
    "under_plan": false,
-   "status": null
+   "status": {
+    "date": "2026-11-06",
+    "type": "on_track",
+    "level": 1,
+    "reasons": [
+     "No status update in 22 days (weekly cadence expected)"
+    ],
+    "snippet": "Summary\n\n    Instructors have a bit more time to complete the expression of interest form. \n    Getting the orientation module shored up \n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------",
+    "author": "Brianna Stines"
+   }
   },
   {
    "name": "ODL Internal Canvas Site",
@@ -10926,17 +10935,23 @@
   ],
   "point_hours": 32,
   "concurrency": {
-   "course_redesign": {
-    "typical": null,
-    "peak": null,
-    "now": 0,
-    "open": null
-   },
    "full_course": {
     "typical": 12,
     "peak": 15,
     "now": 5,
     "open": 7
+   },
+   "video_series": {
+    "typical": 1,
+    "peak": 2,
+    "now": 1,
+    "open": 0
+   },
+   "course_redesign": {
+    "typical": null,
+    "peak": null,
+    "now": 0,
+    "open": null
    },
    "single_video": {
     "typical": 1,
@@ -10948,12 +10963,6 @@
     "typical": 0,
     "peak": 1,
     "now": 0,
-    "open": 0
-   },
-   "video_series": {
-    "typical": 1,
-    "peak": 2,
-    "now": 1,
     "open": 0
    }
   },
@@ -11129,20 +11138,20 @@
    {
     "key": "fall26",
     "label": "Fall 2026 semester",
-    "start": "2026-11-27",
+    "start": "2026-11-28",
     "end": "2026-12-18",
-    "weeks": 3.1,
+    "weeks": 3.0,
     "notes": [
      "Classes Aug 24 \u2013 Dec 9 \u00b7 finals Dec 11\u201317",
      "First ~2 weeks: faculty-support surge \u2014 keep quick-turnaround room",
      "Best filming: Sep \u2013 early Nov (midterm break Oct 17\u201325, Thanksgiving Nov 25\u201329)"
     ],
     "free": {
-     "Design": 209.5,
-     "Media": 219.6,
-     "PM": 104.7
+     "Design": 202.1,
+     "Media": 212.4,
+     "PM": 100.3
     },
-    "free_total": 533.8,
+    "free_total": 514.8,
     "cap_people": 9,
     "roster_n": 9,
     "cap_complete": true
@@ -50451,7 +50460,7 @@
   "point_hours": 32
  },
  "timesheet": {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "team": [
    "Annie Conaghan",
    "Brianna Stines",
@@ -50465,8 +50474,8 @@
   ],
   "data_max": "2026-11-24",
   "last_week": {
-   "start": "2026-11-20",
-   "end": "2026-11-27",
+   "start": "2026-11-21",
+   "end": "2026-11-28",
    "days": 7,
    "submitted": [
     "Kevin DeCloedt",
@@ -50484,23 +50493,23 @@
    "pct": 0.2222
   },
   "last_4_weeks": {
-   "start": "2026-10-30",
-   "end": "2026-11-27",
+   "start": "2026-10-31",
+   "end": "2026-11-28",
    "days": 28,
    "submitted": [
     "Annie Conaghan",
     "Brianna Stines",
     "Kevin DeCloedt",
     "Kuangchen Hsu",
-    "Matthew Simmons",
-    "Yi Lu"
+    "Matthew Simmons"
    ],
    "missing": [
     "Colin Gallagher",
     "Derrick Patrick",
-    "Michael Lerma"
+    "Michael Lerma",
+    "Yi Lu"
    ],
-   "pct": 0.6667
+   "pct": 0.5556
   },
   "person_hours": {
    "since": "2026-06",
@@ -50652,7 +50661,7 @@
     "level": 3,
     "date": "2026-08-10",
     "reasons": [
-     "No status update in 109 days (weekly cadence expected)",
+     "No status update in 110 days (weekly cadence expected)",
      "Past its Asana due date (2026-06-17) and not marked Complete",
      "Over its planned hours \u2014 93h logged vs a 33h plan"
     ],
@@ -50674,7 +50683,7 @@
     "level": 3,
     "date": "2026-08-31",
     "reasons": [
-     "No status update in 88 days (weekly cadence expected)",
+     "No status update in 89 days (weekly cadence expected)",
      "Past its Asana due date (2026-08-31) and not marked Complete"
     ],
     "snippet": "Summary\n\nNo new updates\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------"
@@ -50685,7 +50694,7 @@
     "level": 3,
     "date": "2026-10-05",
     "reasons": [
-     "No status update in 53 days (weekly cadence expected)",
+     "No status update in 54 days (weekly cadence expected)",
      "Past its Asana due date (2026-06-10) and not marked Complete"
     ],
     "snippet": "Summary\n\nFinal adjustments to the Academic Letters for participants and we developed a system for these letters. \n\n----------------------------------------\n\nNext Steps\n\n\n\n----------------------------------------"
@@ -50707,7 +50716,7 @@
     "level": 1,
     "date": "2026-05-11",
     "reasons": [
-     "No status update in 200 days (weekly cadence expected)"
+     "No status update in 201 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\n    Discussing FC1 with Brad this week. \n    Creating best practices doc for studio sessions\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------"
    },
@@ -50717,12 +50726,22 @@
     "level": 1,
     "date": "2026-10-26",
     "reasons": [
-     "No status update in 32 days (weekly cadence expected)"
+     "No status update in 33 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\n\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------"
+   },
+   {
+    "name": "Summer Online 2027",
+    "gid": "1217502401824588",
+    "level": 1,
+    "date": "2026-11-06",
+    "reasons": [
+     "No status update in 22 days (weekly cadence expected)"
+    ],
+    "snippet": "Summary\n\n    Instructors have a bit more time to complete the expression of interest form. \n    Getting the orientation module shored up \n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------"
    }
   ],
-  "n": 8,
+  "n": 9,
   "n_projects_with_updates": 110,
   "available": true,
   "rules": [
@@ -50735,7 +50754,7 @@
  },
  "update_signals": {
   "available": true,
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "window_days": 90,
   "crossdept": [
    {
@@ -51046,7 +51065,7 @@
    {
     "name": "NotebookLM Accuracy for Academic Work",
     "section": "Received Requests - Triage Needed",
-    "age_days": 51,
+    "age_days": 52,
     "created": "2026-10-07",
     "assignee": "Michael Lerma",
     "gid": "1219273519511435",
@@ -51055,7 +51074,7 @@
    {
     "name": "Talk With Your Baby Promotional Videos",
     "section": "Received Requests - Triage Needed",
-    "age_days": 16,
+    "age_days": 17,
     "created": "2026-11-11",
     "assignee": "Michael Lerma",
     "gid": "1220445976541325",
@@ -51064,7 +51083,7 @@
    {
     "name": "I CAN HELP Module-Faculty",
     "section": "Under Review by Unit",
-    "age_days": 165,
+    "age_days": 166,
     "created": "2026-06-15",
     "assignee": "Michael Lerma",
     "gid": "1215738301661919",
@@ -51073,7 +51092,7 @@
    {
     "name": "Digital Learnin Suite for Talk With Your Baby Robinson Community Learning Center",
     "section": "Under Review by Unit",
-    "age_days": 162,
+    "age_days": 163,
     "created": "2026-06-18",
     "assignee": "Michael Lerma",
     "gid": "1215843918393342",
@@ -51082,7 +51101,7 @@
    {
     "name": "Physical AI Simulations into a Mechanics II class",
     "section": "Under Review by Unit",
-    "age_days": 115,
+    "age_days": 116,
     "created": "2026-08-04",
     "assignee": "Michael Lerma",
     "gid": "1217163495978864",
@@ -51091,7 +51110,7 @@
    {
     "name": "i-Lab Portal per Cohort in Canvas",
     "section": "Under Review by Unit",
-    "age_days": 94,
+    "age_days": 95,
     "created": "2026-08-25",
     "assignee": "Michael Lerma",
     "gid": "1217834013007909",
@@ -51100,7 +51119,7 @@
    {
     "name": "St. Josephine Bakhita Educational Film",
     "section": "Under Review by Unit",
-    "age_days": 51,
+    "age_days": 52,
     "created": "2026-10-07",
     "assignee": "Michael Lerma",
     "gid": "1219273269446682",
@@ -60159,7 +60178,7 @@
    "scope": "ASCEND MCOB",
    "gid": "1212343204566399",
    "title": "Project at risk: ASCEND MCOB",
-   "detail": "No status update in 109 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-06-17) and not marked Complete \u00b7 Over its planned hours \u2014 93h logged vs a 33h plan (as of 2026-08-10)",
+   "detail": "No status update in 110 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-06-17) and not marked Complete \u00b7 Over its planned hours \u2014 93h logged vs a 33h plan (as of 2026-08-10)",
    "metric": "flagged at risk",
    "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
    "doc_url": "https://app.asana.com/1/228221773618853/project/1212343204566399",
@@ -60203,7 +60222,7 @@
    "scope": "Sprint - Free-Body Diagram Visualization and Mastery",
    "gid": "1214783923511442",
    "title": "Project at risk: Sprint - Free-Body Diagram Visualization and Mastery",
-   "detail": "No status update in 88 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-08-31) and not marked Complete (as of 2026-08-31)",
+   "detail": "No status update in 89 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-08-31) and not marked Complete (as of 2026-08-31)",
    "metric": "flagged at risk",
    "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
    "doc_url": "https://app.asana.com/1/228221773618853/project/1214783923511442",
@@ -60225,7 +60244,7 @@
    "scope": "Veterans College Math Readiness Course",
    "gid": "1211385006360353",
    "title": "Project at risk: Veterans College Math Readiness Course",
-   "detail": "No status update in 53 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-06-10) and not marked Complete (as of 2026-10-05)",
+   "detail": "No status update in 54 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-06-10) and not marked Complete (as of 2026-10-05)",
    "metric": "flagged at risk",
    "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
    "doc_url": "https://app.asana.com/1/228221773618853/project/1211385006360353",
@@ -60436,7 +60455,7 @@
    "scope": "Media Studio Sessions",
    "gid": "1213478777903328",
    "title": "Project at risk: Media Studio Sessions",
-   "detail": "No status update in 200 days (weekly cadence expected) (as of 2026-05-11)",
+   "detail": "No status update in 201 days (weekly cadence expected) (as of 2026-05-11)",
    "metric": "flagged at risk",
    "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
    "doc_url": "https://app.asana.com/1/228221773618853/project/1213478777903328",
@@ -60458,7 +60477,7 @@
    "scope": "ND-IBM Tech Ethics Lab Video Content Development",
    "gid": "1211654114707733",
    "title": "Project at risk: ND-IBM Tech Ethics Lab Video Content Development",
-   "detail": "No status update in 32 days (weekly cadence expected) (as of 2026-10-26)",
+   "detail": "No status update in 33 days (weekly cadence expected) (as of 2026-10-26)",
    "metric": "flagged at risk",
    "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
    "doc_url": "https://app.asana.com/1/228221773618853/project/1211654114707733",
@@ -60493,6 +60512,28 @@
    "updated_at": "",
    "updated_by": "",
    "first_seen": "2026-08-04"
+  },
+  {
+   "id": "risk-1217502401824588",
+   "category": "post-project",
+   "severity": "medium",
+   "scope_type": "project",
+   "scope": "Summer Online 2027",
+   "gid": "1217502401824588",
+   "title": "Project at risk: Summer Online 2027",
+   "detail": "No status update in 22 days (weekly cadence expected) (as of 2026-11-06)",
+   "metric": "flagged at risk",
+   "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
+   "doc_url": "https://app.asana.com/1/228221773618853/project/1217502401824588",
+   "source": "auto",
+   "status": "Not Started",
+   "owner": "",
+   "target_month": "",
+   "notes": "",
+   "evidence_url": "",
+   "updated_at": "",
+   "updated_by": "",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "manual-asana-enterprise",

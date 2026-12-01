@@ -467,11 +467,11 @@
  "risk-1211654114707733": {
   "status": "Not Started",
   "first_seen": "2026-11-17",
-  "_active": true
+  "_active": false
  },
  "risk-1217502401824588": {
   "status": "Not Started",
   "first_seen": "2026-11-28",
-  "_active": true
+  "_active": false
  }
 }

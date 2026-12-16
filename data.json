@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T06:25:33",
+  "generated_at": "2026-12-16T21:37:18",
   "today": "2026-12-16",
   "point_hours": 32,
   "full_monthly_points": 4,
@@ -7158,7 +7158,7 @@
     "project_type": null,
     "est_size": null,
     "actual_size": null,
-    "actual_h": 56.25,
+    "actual_h": 64.25,
     "est_h": 28.0,
     "impact_tracker": null,
     "post_status": null,
@@ -7173,9 +7173,9 @@
    },
    "est_size": null,
    "actual_size": null,
-   "size_h": 56.2,
+   "size_h": 64.2,
    "size_src": "logged in Asana (time-tracking)",
-   "actual_h": 56.2,
+   "actual_h": 64.2,
    "est_h": 28.0,
    "type": null,
    "start": null,
@@ -10932,17 +10932,11 @@
   ],
   "point_hours": 32,
   "concurrency": {
-   "full_course": {
-    "typical": 12,
-    "peak": 15,
-    "now": 5,
-    "open": 7
-   },
-   "video_series": {
-    "typical": 1,
+   "xr_interactive": {
+    "typical": 0,
     "peak": 1,
     "now": 0,
-    "open": 1
+    "open": 0
    },
    "course_redesign": {
     "typical": null,
@@ -10956,11 +10950,17 @@
     "now": 1,
     "open": 0
    },
-   "xr_interactive": {
-    "typical": 0,
+   "video_series": {
+    "typical": 1,
     "peak": 1,
     "now": 0,
-    "open": 0
+    "open": 1
+   },
+   "full_course": {
+    "typical": 12,
+    "peak": 15,
+    "now": 5,
+    "open": 7
    }
   },
   "concurrency_months": [
@@ -50862,12 +50862,33 @@
     7,
     0,
     0.75
+   ],
+   [
+    "2026-12-15",
+    14,
+    7,
+    0,
+    4.0
+   ],
+   [
+    "2026-12-16",
+    4,
+    7,
+    0,
+    1.0
+   ],
+   [
+    "2026-12-16",
+    14,
+    7,
+    0,
+    3.0
    ]
   ],
   "date_min": "2024-07-10",
-  "date_max": "2026-12-14",
+  "date_max": "2026-12-16",
   "manual_count": 0,
-  "total_hours": 6812.2,
+  "total_hours": 6820.2,
   "source": "asana_time_entries"
  },
  "est_actual": {
@@ -51167,7 +51188,7 @@
    "consequences_under": "Under ~60% of plan with real activity \u2192 the plan was over-scoped, or (most likely right now) time is simply under-logged."
   },
   "over_ratio": 1.2,
-  "actuals_end": "2026-12-14",
+  "actuals_end": "2026-12-16",
   "point_hours": 32
  },
  "timesheet": {
@@ -51183,7 +51204,7 @@
    "Michael Lerma",
    "Yi Lu"
   ],
-  "data_max": "2026-12-14",
+  "data_max": "2026-12-16",
   "last_week": {
    "start": "2026-12-09",
    "end": "2026-12-16",
@@ -51244,9 +51265,9 @@
       "2026-09": 47.25,
       "2026-10": 67.66,
       "2026-11": 48.75,
-      "2026-12": 35.0
+      "2026-12": 36.0
      },
-     "total": 406.8
+     "total": 407.8
     },
     {
      "name": "Kuangchen Hsu",

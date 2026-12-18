@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T18:16:57",
-  "today": "2026-12-17",
+  "generated_at": "2026-12-18T18:01:16",
+  "today": "2026-12-18",
   "point_hours": 32,
   "full_monthly_points": 4,
   "months": [
@@ -23,7 +23,7 @@
    "2027-06",
    "2027-07"
   ],
-  "asana_snapshot_date": "2026-12-17",
+  "asana_snapshot_date": "2026-12-18",
   "sources": {
    "capacity_sheet": "https://docs.google.com/spreadsheets/d/1YD9b8vLnglbA5pmFO6HsE-bvMq7wluHv1P1wY4FCujw/edit?gid=1025292964",
    "asana_project_base": "https://app.asana.com/0/",
@@ -1807,7 +1807,7 @@
     "type": "on_track",
     "level": 1,
     "reasons": [
-     "No status update in 129 days (weekly cadence expected)"
+     "No status update in 130 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\n    Course wrap up; Juliette doing a great job at SOP!\n    Project Close\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------",
     "author": "Annie Conaghan"
@@ -2090,7 +2090,7 @@
     "project_type": "Special Project / Internal NDL Project",
     "est_size": "M",
     "actual_size": null,
-    "actual_h": 57.25,
+    "actual_h": 58.0,
     "est_h": 64.0,
     "impact_tracker": "Up to date",
     "post_status": null,
@@ -2105,9 +2105,9 @@
    },
    "est_size": "M",
    "actual_size": null,
-   "size_h": 57.2,
+   "size_h": 58.0,
    "size_src": "logged in Asana (time-tracking)",
-   "actual_h": 57.2,
+   "actual_h": 58.0,
    "est_h": 64.0,
    "type": "Special Project / Internal NDL Project",
    "start": "2026-06",
@@ -2867,7 +2867,7 @@
     "project_type": "New Course Design",
     "est_size": "XL",
     "actual_size": "XL",
-    "actual_h": 383.17,
+    "actual_h": 383.67,
     "est_h": 445.0,
     "impact_tracker": "Outdated",
     "post_status": null,
@@ -2882,9 +2882,9 @@
    },
    "est_size": "XL",
    "actual_size": "XL",
-   "size_h": 383.2,
+   "size_h": 383.7,
    "size_src": "logged in Asana (time-tracking)",
-   "actual_h": 383.2,
+   "actual_h": 383.7,
    "est_h": 445.0,
    "type": "New Course Design",
    "start": "2026-06",
@@ -3421,7 +3421,7 @@
     "project_type": "Special Project",
     "est_size": "Unique",
     "actual_size": null,
-    "actual_h": 29.67,
+    "actual_h": 31.17,
     "est_h": 30.0,
     "impact_tracker": null,
     "post_status": null,
@@ -3436,9 +3436,9 @@
    },
    "est_size": "Unique",
    "actual_size": null,
-   "size_h": 29.7,
+   "size_h": 31.2,
    "size_src": "logged in Asana (time-tracking)",
-   "actual_h": 29.7,
+   "actual_h": 31.2,
    "est_h": 30.0,
    "type": "Special Project",
    "start": "2026-06",
@@ -3786,7 +3786,7 @@
     "type": "on_track",
     "level": 1,
     "reasons": [
-     "No status update in 108 days (weekly cadence expected)"
+     "No status update in 109 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\nNo new updates\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------",
     "author": "Annie Conaghan"
@@ -4409,7 +4409,7 @@
     "project_type": "New Course Design",
     "est_size": "M",
     "actual_size": "M",
-    "actual_h": 221.75,
+    "actual_h": 229.75,
     "est_h": 294.0,
     "impact_tracker": "Up to date",
     "post_status": null,
@@ -4424,9 +4424,9 @@
    },
    "est_size": "M",
    "actual_size": "M",
-   "size_h": 221.8,
+   "size_h": 229.8,
    "size_src": "logged in Asana (time-tracking)",
-   "actual_h": 221.8,
+   "actual_h": 229.8,
    "est_h": 294.0,
    "type": "New Course Design",
    "start": "2026-06",
@@ -4505,8 +4505,8 @@
    "status_display": "In Progress",
    "task_est_hours": null,
    "budget_hours": 169.36,
-   "actual_hours": 118.0,
-   "budget_pct": 0.6967,
+   "actual_hours": 126.0,
+   "budget_pct": 0.744,
    "over_budget": false,
    "over_plan": false,
    "under_plan": false,
@@ -6505,7 +6505,7 @@
     "type": "on_track",
     "level": 1,
     "reasons": [
-     "No status update in 73 days (weekly cadence expected)"
+     "No status update in 74 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\nFinal adjustments to the Academic Letters for participants and we developed a system for these letters. \n\n----------------------------------------\n\nNext Steps\n\n\n\n----------------------------------------",
     "author": "Annie Conaghan"
@@ -6916,7 +6916,7 @@
     "type": "on_track",
     "level": 1,
     "reasons": [
-     "No status update in 220 days (weekly cadence expected)"
+     "No status update in 221 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\n    Discussing FC1 with Brad this week. \n    Creating best practices doc for studio sessions\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------",
     "author": "Derrick Patrick"
@@ -7158,7 +7158,7 @@
     "project_type": null,
     "est_size": null,
     "actual_size": null,
-    "actual_h": 64.25,
+    "actual_h": 65.33,
     "est_h": 28.0,
     "impact_tracker": null,
     "post_status": null,
@@ -7173,9 +7173,9 @@
    },
    "est_size": null,
    "actual_size": null,
-   "size_h": 64.2,
+   "size_h": 65.3,
    "size_src": "logged in Asana (time-tracking)",
-   "actual_h": 64.2,
+   "actual_h": 65.3,
    "est_h": 28.0,
    "type": null,
    "start": null,
@@ -10752,7 +10752,7 @@
  "asana_only_projects": [],
  "plan_model": {
   "source": "estimator calibration.json",
-  "provenance": "data_all/time_entries.csv (3,427 entries, 3045.8h, 2024-07-10..2026-12-11, ODL staff time)",
+  "provenance": "data_all/time_entries.csv (3,430 entries, 3053.8h, 2024-07-10..2026-12-17, ODL staff time)",
   "archetypes": [
    {
     "key": "full_course",
@@ -10852,7 +10852,7 @@
     "values": [
      12.0,
      15.5,
-     118.0
+     126.0
     ],
     "note": "n<4 -- raw values shown; interpolated quartiles withheld",
     "weeks": {
@@ -10938,22 +10938,16 @@
     "now": 0,
     "open": 1
    },
-   "xr_interactive": {
-    "typical": 0,
-    "peak": 1,
-    "now": 0,
-    "open": 0
-   },
    "full_course": {
     "typical": 12,
     "peak": 15,
     "now": 5,
     "open": 7
    },
-   "single_video": {
-    "typical": 1,
-    "peak": 3,
-    "now": 1,
+   "xr_interactive": {
+    "typical": 0,
+    "peak": 1,
+    "now": 0,
     "open": 0
    },
    "course_redesign": {
@@ -10961,6 +10955,12 @@
     "peak": null,
     "now": 0,
     "open": null
+   },
+   "single_video": {
+    "typical": 1,
+    "peak": 3,
+    "now": 1,
+    "open": 0
    }
   },
   "concurrency_months": [
@@ -11135,20 +11135,20 @@
    {
     "key": "fall26",
     "label": "Fall 2026 semester",
-    "start": "2026-12-17",
+    "start": "2026-12-18",
     "end": "2026-12-18",
-    "weeks": 0.3,
+    "weeks": 0.1,
     "notes": [
      "Classes Aug 24 \u2013 Dec 9 \u00b7 finals Dec 11\u201317",
      "First ~2 weeks: faculty-support surge \u2014 keep quick-turnaround room",
      "Best filming: Sep \u2013 early Nov (midterm break Oct 17\u201325, Thanksgiving Nov 25\u201329)"
     ],
     "free": {
-     "Design": 20.0,
-     "Media": 21.2,
-     "PM": 9.7
+     "Design": 10.0,
+     "Media": 10.6,
+     "PM": 4.8
     },
-    "free_total": 50.9,
+    "free_total": 25.4,
     "cap_people": 8,
     "roster_n": 9,
     "cap_complete": true
@@ -50864,11 +50864,25 @@
     0.75
    ],
    [
+    "2026-12-14",
+    6,
+    67,
+    0,
+    2.0
+   ],
+   [
     "2026-12-15",
     14,
     7,
     0,
     4.0
+   ],
+   [
+    "2026-12-15",
+    6,
+    7,
+    0,
+    1.5
    ],
    [
     "2026-12-16",
@@ -50883,12 +50897,75 @@
     7,
     0,
     3.0
+   ],
+   [
+    "2026-12-16",
+    6,
+    67,
+    0,
+    3.0
+   ],
+   [
+    "2026-12-16",
+    4,
+    7,
+    0,
+    0.5
+   ],
+   [
+    "2026-12-16",
+    4,
+    7,
+    0,
+    2.0
+   ],
+   [
+    "2026-12-17",
+    6,
+    67,
+    0,
+    3.0
+   ],
+   [
+    "2026-12-17",
+    4,
+    7,
+    0,
+    3.0
+   ],
+   [
+    "2026-12-17",
+    4,
+    7,
+    0,
+    0.75
+   ],
+   [
+    "2026-12-17",
+    4,
+    7,
+    0,
+    0.75
+   ],
+   [
+    "2026-12-18",
+    4,
+    7,
+    0,
+    0.5
+   ],
+   [
+    "2026-12-18",
+    4,
+    7,
+    0,
+    0.33
    ]
   ],
   "date_min": "2024-07-10",
-  "date_max": "2026-12-16",
+  "date_max": "2026-12-18",
   "manual_count": 0,
-  "total_hours": 6820.2,
+  "total_hours": 6837.6,
   "source": "asana_time_entries"
  },
  "est_actual": {
@@ -50926,8 +51003,8 @@
     "gid": "1212638027964018",
     "planned_hours": 169.4,
     "task_est_hours": null,
-    "actual_hours": 118.0,
-    "pct": 0.6967,
+    "actual_hours": 126.0,
+    "pct": 0.744,
     "over": false,
     "under": false,
     "has_budget": true,
@@ -51188,11 +51265,11 @@
    "consequences_under": "Under ~60% of plan with real activity \u2192 the plan was over-scoped, or (most likely right now) time is simply under-logged."
   },
   "over_ratio": 1.2,
-  "actuals_end": "2026-12-16",
+  "actuals_end": "2026-12-18",
   "point_hours": 32
  },
  "timesheet": {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "team": [
    "Annie Conaghan",
    "Brianna Stines",
@@ -51204,10 +51281,10 @@
    "Michael Lerma",
    "Yi Lu"
   ],
-  "data_max": "2026-12-16",
+  "data_max": "2026-12-18",
   "last_week": {
-   "start": "2026-12-10",
-   "end": "2026-12-17",
+   "start": "2026-12-11",
+   "end": "2026-12-18",
    "days": 7,
    "submitted": [
     "Annie Conaghan",
@@ -51225,8 +51302,8 @@
    "pct": 0.4444
   },
   "last_4_weeks": {
-   "start": "2026-11-19",
-   "end": "2026-12-17",
+   "start": "2026-11-20",
+   "end": "2026-12-18",
    "days": 28,
    "submitted": [
     "Annie Conaghan",
@@ -51265,9 +51342,9 @@
       "2026-09": 47.25,
       "2026-10": 67.66,
       "2026-11": 48.75,
-      "2026-12": 36.0
+      "2026-12": 43.83
      },
-     "total": 407.8
+     "total": 415.6
     },
     {
      "name": "Kuangchen Hsu",
@@ -51349,9 +51426,9 @@
       "2026-09": 42.75,
       "2026-10": 29.75,
       "2026-11": 51.5,
-      "2026-12": 30.25
+      "2026-12": 39.75
      },
-     "total": 326.3
+     "total": 335.8
     },
     {
      "name": "Annie Conaghan",
@@ -51393,7 +51470,7 @@
     "level": 3,
     "date": "2026-08-10",
     "reasons": [
-     "No status update in 129 days (weekly cadence expected)",
+     "No status update in 130 days (weekly cadence expected)",
      "Past its Asana due date (2026-06-17) and not marked Complete",
      "Over its planned hours \u2014 93h logged vs a 33h plan"
     ],
@@ -51415,7 +51492,7 @@
     "level": 3,
     "date": "2026-08-31",
     "reasons": [
-     "No status update in 108 days (weekly cadence expected)",
+     "No status update in 109 days (weekly cadence expected)",
      "Past its Asana due date (2026-08-31) and not marked Complete"
     ],
     "snippet": "Summary\n\nNo new updates\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------"
@@ -51426,7 +51503,7 @@
     "level": 3,
     "date": "2026-10-05",
     "reasons": [
-     "No status update in 73 days (weekly cadence expected)",
+     "No status update in 74 days (weekly cadence expected)",
      "Past its Asana due date (2026-06-10) and not marked Complete"
     ],
     "snippet": "Summary\n\nFinal adjustments to the Academic Letters for participants and we developed a system for these letters. \n\n----------------------------------------\n\nNext Steps\n\n\n\n----------------------------------------"
@@ -51467,7 +51544,7 @@
     "level": 1,
     "date": "2026-05-11",
     "reasons": [
-     "No status update in 220 days (weekly cadence expected)"
+     "No status update in 221 days (weekly cadence expected)"
     ],
     "snippet": "Summary\n\n    Discussing FC1 with Brad this week. \n    Creating best practices doc for studio sessions\n\n----------------------------------------\n\nNext steps\n\n\n\n----------------------------------------"
    }
@@ -51485,7 +51562,7 @@
  },
  "update_signals": {
   "available": true,
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "window_days": 90,
   "crossdept": [
    {
@@ -51722,6 +51799,13 @@
     ]
    },
    {
+    "gid": "1212638027964018",
+    "name": "Ultrasound Communication Video",
+    "issues": [
+     "updates written by Matthew Simmons while the Asana owner is Annie Conaghan"
+    ]
+   },
+   {
     "gid": "1217502401824588",
     "name": "Summer Online 2027",
     "issues": [
@@ -51755,13 +51839,6 @@
     "issues": [
      "~weekly cadence, but a 35-day silent gap (2026-07-27 \u2192 2026-08-31)"
     ]
-   },
-   {
-    "gid": "1211385006360353",
-    "name": "Veterans College Math Readiness Course",
-    "issues": [
-     "~weekly cadence, but a 21-day silent gap (2026-06-26 \u2192 2026-07-17)"
-    ]
    }
   ]
  },
@@ -51777,7 +51854,7 @@
    {
     "name": "NotebookLM Accuracy for Academic Work",
     "section": "Received Requests - Triage Needed",
-    "age_days": 71,
+    "age_days": 72,
     "created": "2026-10-07",
     "assignee": "Michael Lerma",
     "gid": "1219273519511435",
@@ -51786,7 +51863,7 @@
    {
     "name": "I CAN HELP Module-Faculty",
     "section": "Under Review by Unit",
-    "age_days": 185,
+    "age_days": 186,
     "created": "2026-06-15",
     "assignee": "Michael Lerma",
     "gid": "1215738301661919",
@@ -51795,7 +51872,7 @@
    {
     "name": "Digital Learnin Suite for Talk With Your Baby Robinson Community Learning Center",
     "section": "Under Review by Unit",
-    "age_days": 182,
+    "age_days": 183,
     "created": "2026-06-18",
     "assignee": "Michael Lerma",
     "gid": "1215843918393342",
@@ -51804,7 +51881,7 @@
    {
     "name": "Physical AI Simulations into a Mechanics II class",
     "section": "Under Review by Unit",
-    "age_days": 135,
+    "age_days": 136,
     "created": "2026-08-04",
     "assignee": "Michael Lerma",
     "gid": "1217163495978864",
@@ -51813,7 +51890,7 @@
    {
     "name": "i-Lab Portal per Cohort in Canvas",
     "section": "Under Review by Unit",
-    "age_days": 114,
+    "age_days": 115,
     "created": "2026-08-25",
     "assignee": "Michael Lerma",
     "gid": "1217834013007909",
@@ -51822,7 +51899,7 @@
    {
     "name": "St. Josephine Bakhita Educational Film",
     "section": "Under Review by Unit",
-    "age_days": 71,
+    "age_days": 72,
     "created": "2026-10-07",
     "assignee": "Michael Lerma",
     "gid": "1219273269446682",
@@ -51831,7 +51908,7 @@
    {
     "name": "Talk With Your Baby Promotional Videos",
     "section": "Under Review by Unit",
-    "age_days": 36,
+    "age_days": 37,
     "created": "2026-11-11",
     "assignee": "Michael Lerma",
     "gid": "1220445976541325",
@@ -60204,7 +60281,7 @@
    "scope": "ASCEND MCOB",
    "gid": "1212343204566399",
    "title": "Project at risk: ASCEND MCOB",
-   "detail": "No status update in 129 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-06-17) and not marked Complete \u00b7 Over its planned hours \u2014 93h logged vs a 33h plan (as of 2026-08-10)",
+   "detail": "No status update in 130 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-06-17) and not marked Complete \u00b7 Over its planned hours \u2014 93h logged vs a 33h plan (as of 2026-08-10)",
    "metric": "flagged at risk",
    "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
    "doc_url": "https://app.asana.com/1/228221773618853/project/1212343204566399",
@@ -60248,7 +60325,7 @@
    "scope": "Sprint - Free-Body Diagram Visualization and Mastery",
    "gid": "1214783923511442",
    "title": "Project at risk: Sprint - Free-Body Diagram Visualization and Mastery",
-   "detail": "No status update in 108 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-08-31) and not marked Complete (as of 2026-08-31)",
+   "detail": "No status update in 109 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-08-31) and not marked Complete (as of 2026-08-31)",
    "metric": "flagged at risk",
    "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
    "doc_url": "https://app.asana.com/1/228221773618853/project/1214783923511442",
@@ -60270,7 +60347,7 @@
    "scope": "Veterans College Math Readiness Course",
    "gid": "1211385006360353",
    "title": "Project at risk: Veterans College Math Readiness Course",
-   "detail": "No status update in 73 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-06-10) and not marked Complete (as of 2026-10-05)",
+   "detail": "No status update in 74 days (weekly cadence expected) \u00b7 Past its Asana due date (2026-06-10) and not marked Complete (as of 2026-10-05)",
    "metric": "flagged at risk",
    "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
    "doc_url": "https://app.asana.com/1/228221773618853/project/1211385006360353",
@@ -60503,7 +60580,7 @@
    "scope": "Media Studio Sessions",
    "gid": "1213478777903328",
    "title": "Project at risk: Media Studio Sessions",
-   "detail": "No status update in 220 days (weekly cadence expected) (as of 2026-05-11)",
+   "detail": "No status update in 221 days (weekly cadence expected) (as of 2026-05-11)",
    "metric": "flagged at risk",
    "suggested_action": "Read the weekly update and follow up on the blocker or timeline.",
    "doc_url": "https://app.asana.com/1/228221773618853/project/1213478777903328",
